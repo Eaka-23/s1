@@ -1,0 +1,6 @@
+{
+  "name": "เซเลอร์มูน R: ศึกพลังตัวเลข",
+  "description": "เกมมือถือ 9:16 ต่อสู้ปล่อยพลังเซเลอร์มูน R จิ้มตัวเลขที่เหมือนกันและบวกกันหารลงตัวแบบไม่มีเศษ แข่งกับเวลาเพื่อเอาชนะปีศาจแห่งความมืด",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
